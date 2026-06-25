@@ -1,0 +1,6 @@
+{
+  "name": "Thanjavur Artisan Crafts",
+  "description": "Authentic handmade dancing dolls, Tanjore paintings, and traditional crafts by master artisans of Thanjavur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
